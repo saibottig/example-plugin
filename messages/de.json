@@ -1,0 +1,164 @@
+{
+  "nav": {
+    "skills": "Kenntnisse",
+    "experience": "Erfahrung",
+    "education": "Ausbildung",
+    "contact": "Kontakt",
+    "cta": "Kontakt aufnehmen"
+  },
+  "hero": {
+    "name": "Tobias Woelk",
+    "role": "Senior Software Engineer & Technical Lead",
+    "subtitle": "IT Consultant · Freelancer",
+    "pitch": "Als Senior Software Engineer mit 8 Jahren Erfahrung bringe ich tiefgreifende Expertise in hochregulierten KRITIS-Umfeldern und skalierbaren Backend-Architekturen mit. Ich stehe für technische Verlässlichkeit, Clean Code und die Lösung komplexer Herausforderungen.",
+    "available": "Sofort verfügbar",
+    "availableSince": "seit 1. Juni 2026",
+    "fullTime": "Vollzeit",
+    "location": "Münster, Deutschland · Remote möglich",
+    "ctaContact": "Kontakt aufnehmen",
+    "ctaCv": "Lebenslauf herunterladen"
+  },
+  "values": {
+    "heading": "Was ich mitbringe",
+    "card1Title": "KRITIS & Banking-Expertise",
+    "card1Text": "Tiefgreifende Erfahrung in hochregulierten Bankenumgebungen — strikte BSI-Grundschutz- und BAIT-Anforderungen in hochverfügbaren, ausfallsicheren Systemen.",
+    "card2Title": "Skalierbare Backend-Architekturen",
+    "card2Text": "Domain-Driven Design, Microservices und Hexagonal Architecture für Enterprise-Systeme mit Millionen von Transaktionen täglich.",
+    "card3Title": "KI-gestützte Entwicklung",
+    "card3Text": "Produktiver Einsatz moderner AI-Assisted-Development-Workflows — von intelligenter Code-Analyse bis hin zu automatisierten Architekturentscheidungen.",
+    "locationBadge": "100% Remote oder Vor-Ort in Münster (gelegentliche Reisen möglich)"
+  },
+  "skills": {
+    "heading": "Technische Kenntnisse",
+    "backendTitle": "Backend-Entwicklung & Architektur",
+    "devopsTitle": "Cloud, DevOps & Methoden",
+    "leadershipTitle": "Technische Führung & Mentoring",
+    "backend": [
+      "Java 17/21",
+      "Spring Boot",
+      "Spring Security",
+      "Kotlin",
+      "Microservices",
+      "REST APIs",
+      "Hexagonal Architecture",
+      "Clean Code",
+      "Domain-Driven Design"
+    ],
+    "devops": [
+      "OpenShift",
+      "Docker",
+      "Kubernetes",
+      "CI/CD Pipelines",
+      "SQL",
+      "Camunda BPMN",
+      "AI-Assisted Development"
+    ],
+    "leadership": [
+      "Technical Management",
+      "Enterprise Architecture",
+      "Clean Code Principles",
+      "Mentoring & Onboarding",
+      "Scrum",
+      "Kanban",
+      "SAFe"
+    ]
+  },
+  "experience": {
+    "heading": "Berufserfahrung",
+    "segmentsLabel": "Projektsegmente",
+    "highlightsLabel": "Übergreifend",
+    "entries": [
+      {
+        "id": "atruvia",
+        "period": "04/2020 – 05/2026",
+        "company": "Atruvia AG",
+        "role": "Senior Software Engineer & Technical Ownership",
+        "isSegmented": true,
+        "segments": [
+          {
+            "name": "Dimensionen & FlexFeature",
+            "period": "2025 – 2026",
+            "bullets": [
+              "Design skalierbarer, mehrdimensionaler Reporting-Konfigurationen und dynamischer Feature-Flags",
+              "Entwicklung in einer streng regulierten KRITIS-Banking-Umgebung mit OpenShift, REST und SQL",
+              "Einhaltung höchster Enterprise-Architekturstandards im agree21-Ökosystem"
+            ]
+          },
+          {
+            "name": "Institutshierarchie",
+            "period": "2023 – 2026",
+            "bullets": [
+              "Technische Ownership und strategische Migration komplexer Legacy-Organisationshierarchiensysteme",
+              "Modernisierung auf Microservices mit Java 21 und Spring Boot",
+              "Architekturentscheidungen und technische Führung des Migrationsprojekts"
+            ]
+          },
+          {
+            "name": "Basisdaten",
+            "period": "2022 – 2025",
+            "bullets": [
+              "Modernisierung und Weiterentwicklung der Kerndatenschichten im agree21Finanzen-Ökosystem",
+              "Optimierung kritischer Datenpipelines und -modelle für den deutschen Bankenmarkt"
+            ]
+          }
+        ],
+        "highlights": [
+          "Kontinuierliches Onboarding und Mentoring von Teammitgliedern",
+          "Einhaltung strenger Enterprise-Architekturstandards über alle Projekte hinweg"
+        ]
+      },
+      {
+        "id": "narravero",
+        "period": "11/2022 – 03/2024",
+        "company": "Narravero GmbH",
+        "role": "Senior Software Engineer",
+        "bullets": [
+          "Entwicklung und Wartung robuster IoT-Backend-Integrationen und mobiler Android-Umgebungen (diwima, Steiner/Burris Connect)",
+          "Nahtlose Verbindung physischer Tracking-Hardware mit skalierbaren Cloud-Komponenten",
+          "Agile Entwicklung nach Scrum-Prinzipien"
+        ]
+      },
+      {
+        "id": "sparda",
+        "period": "11/2022 – 04/2023",
+        "company": "Sparda Bank München",
+        "role": "Technical Lead / Technical Management",
+        "bullets": [
+          "Technische End-to-End-Umsetzung und Architekturdesign einer Verwahrentgelt-Applikation (Java, Spring Boot, Angular)",
+          "Systemarchitektur, CI/CD-Pipeline-Implementierung und regulatorisches Compliance-Management",
+          "Einhaltung strenger Bankenstandards und aufsichtsrechtlicher Anforderungen"
+        ]
+      },
+      {
+        "id": "check24",
+        "period": "2018 – 2020",
+        "company": "CHECK24 Shopping",
+        "role": "Android Developer",
+        "bullets": [
+          "Native E-Commerce-Entwicklung für die CHECK24-Android-Retail-App",
+          "Mitarbeit an PHP-Middleware-Migration in Richtung Symfony-Framework"
+        ]
+      }
+    ]
+  },
+  "education": {
+    "heading": "Ausbildung",
+    "degree": "Bachelor of Science (BSc) · Informatik",
+    "institution": "Universität Münster",
+    "year": "2018"
+  },
+  "contact": {
+    "heading": "Kontakt",
+    "cta": "Bereit für eine neue Herausforderung. Ich freue mich auf Ihre Nachricht.",
+    "emailLabel": "E-Mail",
+    "email": "tobias.woelk@example.com",
+    "linkedinLabel": "LinkedIn",
+    "linkedinUrl": "#",
+    "availabilityNote": "Vollzeit verfügbar · sofort"
+  },
+  "footer": {
+    "copyright": "© 2026 Tobias Woelk",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutzerklärung"
+  }
+}
